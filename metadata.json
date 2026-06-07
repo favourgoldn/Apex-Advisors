@@ -1,0 +1,6 @@
+{
+  "name": "Apex Advisors",
+  "description": "An elite, premium fiduciary wealth management and financial planning platform with integrated Client and Advisor Portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
